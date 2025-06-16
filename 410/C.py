@@ -11,11 +11,3 @@ for i in range(Q):
             print(A[(query[1] - 1 + k) % N])
         case 3:
             k += query[1]
-        
-
-
-    
-
-
-
-
