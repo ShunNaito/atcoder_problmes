@@ -1,7 +1,7 @@
 N, K = map(int,input().split())
 S = input()
 T = [""] * 4
-# print(T)
+
 chunk1_l = []
 chunk1_r = []
 if S[0] == "1": chunk1_l.append(0)
