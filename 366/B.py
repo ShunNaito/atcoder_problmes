@@ -12,13 +12,6 @@ T = [[""] * N for _ in range(M)]
 for i in range(N):
     for j in range(len(S[i])):
         T[j][N - 1 - i] = S[i][j]
-        # print(i, j)
-        # print(S[i][j], T)
-
-# for i in range(M):
-#     for j in range(N - 1, -1, -1):
-#         if T[i][j]
-
 
 for i in range(M):
     T_i_len = len("".join(T[i]))
