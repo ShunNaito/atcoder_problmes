@@ -1,3 +1,4 @@
+import itertools
 N, Q = map(int,input().split())
 A = list(map(int,input().split()))
 # B = list(int(input()) for _ in range(Q))
@@ -10,10 +11,11 @@ for i in range(N):
     s[A[i]] += A[i]
     c[A[i]] += 1
     
-
-for i in range(len(s) - 1):
-    s[i + 1] += s[i]
-    c[i + 1] += c[i]
+s = list(itertools.accumulate(s))
+c = list(itertools.accumulate(c))
+# for i in range(len(s) - 1):
+#     s[i + 1] += s[i]
+#     c[i + 1] += c[i]
 
 # print(s, c)
 
