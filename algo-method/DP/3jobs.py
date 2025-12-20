@@ -1,0 +1,14 @@
+N = int(input())
+A = [list(map(int,input().split())) for _ in range(N)]
+
+dp = [[0] * 3 for _ in range(N)]
+
+for i in range(N):
+    if N == 0:
+        dp[0] = A[0]
+    else:
+        dp[i][0] = max(dp[i - 1][1] + A[i][0], dp[i - 1][2] + A[i][0])
+        dp[i][1] = max(dp[i - 1][0] + A[i][1], dp[i - 1][2] + A[i][1])
+        dp[i][2] = max(dp[i - 1][0] + A[i][2], dp[i - 1][1] + A[i][2])
+
+print(max(dp[N - 1]))
