@@ -1,3 +1,5 @@
+# https://qiita.com/_oga_/items/4b6d9c3681e2bfc47c91
+
 def func(n, progress, r):
     if r == 0:
         # result.append(progress)

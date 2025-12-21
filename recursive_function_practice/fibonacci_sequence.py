@@ -1,3 +1,5 @@
+# https://qiita.com/drken/items/23a4f604fa3f505dd5ad
+
 def func(n):
     if n == 0:
         return 0
